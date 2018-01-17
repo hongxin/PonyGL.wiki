@@ -5,4 +5,8 @@ Image input and output devices such as cameras and displays, graphics hardware a
 
 The course is open to undergraduate students of College of Computer Science, Zhejiang University.
 
+## Instructor
+[Dr. Hongxin Zhang](http://www.cad.zju.edu.cn/home/zhx)
+
+## Courses
 * Computer Graphics 2017
